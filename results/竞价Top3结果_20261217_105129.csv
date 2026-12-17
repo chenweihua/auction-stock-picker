@@ -1,0 +1,4 @@
+﻿code,name,score,score_raw,score_worst,score_robust,gap,vol_ratio,amount_wan,turnover,float_cap,weibi,speed,amt_ratio,amt_pct,price,source,sentiment_state,sentiment_temp,zone,s_jjzf,s_jje,s_noe,s_vol_ratio,s_turnover_fit,s_float_cap,s_activeness,s_momentum
+300638,广和通,46.0,76.67,0.0,46.0,5.42,14.43,205742.2,18.81,111.57,28.12,-0.52,1844.1,100.0,21.14,EM,主升,81.0,,85.3,70.0,68.7,100.0,100,86.1,0.0,43.7
+300853,申昊科技,44.57,59.08,22.8,44.57,2.65,4.87,19927.9,4.8,42.54,-4.04,1.43,468.5,33.3,29.12,EM,,,,70.4,33.3,22.8,55.3,100,100.0,74.9,66.6
+603728,鸣志电器,39.43,65.71,0.0,39.43,3.49,6.68,154753.0,5.61,278.56,10.89,0.0,555.5,66.7,66.5,EM,,,,83.8,66.7,44.1,81.1,100,0.0,63.7,45.4
