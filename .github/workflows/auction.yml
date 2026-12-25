@@ -24,6 +24,23 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      # 【闸门步骤】
+      - name: Check Beijing Time Window
+        id: time_gate
+        run: |
+          # 获取北京时间的小时和分钟
+          BJ_HOUR=$(date -u -d "+8 hours" +"%H")
+          BJ_MIN=$(date -u -d "+8 hours" +"%M")
+          BJ_TOTAL=$((10#$BJ_HOUR * 60 + 10#$BJ_MIN))
+          
+          # 定义窗口: 09:26 (566) 到 10:15 (615)
+          if [ $BJ_TOTAL -ge 566 ] && [ $BJ_TOTAL -le 615 ]; then
+            echo "✅ Time OK: ${BJ_HOUR}:${BJ_MIN}"
+            echo "run=true" >> $GITHUB_OUTPUT
+          else
+            echo "⏳ Skipped: ${BJ_HOUR}:${BJ_MIN} is outside 09:26-10:15"
+            echo "run=false" >> $GITHUB_OUTPUT
+          fi
       - name: 检出仓库
         uses: actions/checkout@v4
 
